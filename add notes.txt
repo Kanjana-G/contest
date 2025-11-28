@@ -1,0 +1,8 @@
+su-->switch user
+mkdir-->list all the directories
+ls -l-->list all the files and folders
+clear-->clear everything
+touch first.txt-->creates a file
+echo "message"-->stores a msg in file
+cal-->display a date
+cp second.txt first.txt-->copies content from one file to other (source destination)

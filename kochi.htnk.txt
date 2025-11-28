@@ -1,0 +1,13 @@
+
+                KOCHI
+<html>
+<body> 
+<img src="kochi.jpg" width="500" height="300">
+<ol>
+<li>back water village</li>
+<li>kathakali show</li>
+<li>Munnar visit</li>
+</ol>
+<button type="button">payment
+</body>
+</html>

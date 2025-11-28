@@ -1,0 +1,69 @@
+
+<html>
+<head>
+  <title>FarmFresh Store</title>
+  </head>
+
+<body class="bg-green-50 ">
+
+    <h1 class="text-center text-2xl font-bold bg-green-600 text-white p-3">
+    FarmFresh Store
+  </h1>
+
+     <div class="p-4">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+
+           <div class="bg-white p-4 border rounded text-center">
+        <h3 class="font-semibold text-green-700">Apple</h3>
+        <p>₹100</p>
+        <button id="apple" class="bg-green-600 text-white px-3 py-1 rounded mt-2">Add to Cart</button>
+      </div>
+
+      
+      <div class="bg-white p-4 border rounded text-center">
+        <h3 class="font-semibold text-green-700">Carrot</h3>
+        <p>₹60</p>
+        <button id="carrot" class="bg-green-600 text-white px-3 py-1 rounded mt-2">Add to Cart</button>
+      </div>
+
+            <div class="bg-white p-4 border rounded text-center">
+        <h3 class="font-semibold text-green-700">Honey</h3>
+        <p>₹200</p>
+        <button id="honey" class="bg-green-600 text-white px-3 py-1 rounded mt-2">Add to Cart</button>
+      </div>
+
+    </div>
+
+        <div class="mt-6 bg-white p-4 border rounded">
+      <h2 class="text-lg font-semibold text-green-700">🛒 Cart</h2>
+      <ul id="cart" class="list-disc ml-6 text-gray-700"></ul>
+      <p id="total" class="font-bold text-green-800 mt-2">Total: ₹0</p>
+    </div>
+  </div>
+
+  <script>
+    let cartList = document.querySelector("#cart");
+    let totalPrice = document.querySelector("#total");
+    let total = 0;
+
+    document.querySelector("#apple").onclick = () => {
+      cartList.innerHTML += "<li>Apple - ₹100</li>";
+      total += 100;
+      totalPrice.textContent = "Total: ₹" + total;
+    };
+
+    document.querySelector("#carrot").onclick = () => {
+      cartList.innerHTML += "<li>Carrot - ₹60</li>";
+      total += 60;
+      totalPrice.textContent = "Total: ₹" + total;
+    };
+
+    document.querySelector("#honey").onclick = () => {
+      cartList.innerHTML += "<li>Honey - ₹200</li>";
+      total += 200;
+      totalPrice.textContent = "Total: ₹" + total;
+    };
+  </script>
+
+</body>
+</html>

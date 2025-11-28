@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TasteVille</title>
+</head>
+<body>
+
+    <h1>TasteVille – Menu</h1>
+
+    <!-- MENU TABLE (HTML Requirement Completed) -->
+    <table border="1" cellpadding="10">
+        <tr>
+            <th>Food Item</th>
+            <th>Price</th>
+        </tr>
+        <tr>
+            <td>Pizza</td>
+            <td>250</td>
+        </tr>
+        <tr>
+            <td>Burger</td>
+            <td>120</td>
+        </tr>
+        <tr>
+            <td>Fries</td>
+            <td>90</td>
+        </tr>
+    </table>
+
+    <h2>Feedback Form</h2>
+
+    <!-- FEEDBACK FORM -->
+    <form id="form">
+        Name: <br>
+        <input type="text" id="name"><br><br>
+
+        Message: <br>
+        <input type="text" id="msg"><br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <h3>Your Feedback:</h3>
+    <div id="output"></div>
+
+    <!-- JAVASCRIPT + DOM (Validation + Showing Feedback) -->
+    <script>
+        document.getElementById("form").addEventListener("submit", function(event){
+            event.preventDefault();  // Stop page reload
+
+            let name = document.getElementById("name").value;
+            let msg = document.getElementById("msg").value;
+
+            // SIMPLE VALIDATION
+            if(name === "" || msg === ""){
+                alert("Please fill all fields!");
+                return;
+            }
+
+            // SHOW FEEDBACK USING DOM
+            document.getElementById("output").innerHTML += 
+                "<p><b>" + name + "</b>: " + msg + "</p>";
+
+            // CLEAR FORM
+            document.getElementById("form").reset();
+        });
+    </script>
+
+</body>
+</html>

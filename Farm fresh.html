@@ -1,0 +1,57 @@
+<html>
+<head>
+  <title>FarmFresh Store</title>
+  <style>
+    body {
+      background-color: #f0fff4;      color: #2f4f2f;      font-family: Arial, sans-serif;
+    }
+    h1 {
+      text-align: center;
+      color: green;
+    }
+    button {
+      background-color: green;
+      color: white;
+      border: none;
+      border-radius: 5px;
+    }
+    button:hover {
+      background-color: darkgreen;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1> FarmFresh – Organic Store</h1>
+
+  <p>Apple – ₹100 
+    <button onclick="cart.innerHTML += '<li>Apple - ₹100</li>'; total += 100; totalText.textContent = 'Total: ₹' + total;">
+      Add to Cart
+    </button>
+  </p>
+
+  <p>Carrot – ₹60 
+    <button onclick="cart.innerHTML += '<li>Carrot - ₹60</li>'; total += 60; totalText.textContent = 'Total: ₹' + total;">
+      Add to Cart
+    </button>
+  </p>
+
+  <p>Honey – ₹200 
+    <button onclick="cart.innerHTML += '<li>Honey - ₹200</li>'; total += 200; totalText.textContent = 'Total: ₹' + total;">
+      Add to Cart
+    </button>
+  </p>
+
+  <h3> Cart:</h3>
+  <ul id="cart"></ul>
+  <p id="totalText">Total: ₹0</p>
+
+  <script>
+    total = 0
+    cart = cart
+    totalText = totalText
+  </script>
+
+</body>
+</html>
